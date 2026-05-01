@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Jeff webovky</title>
+
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+	<!-- Naše vlastní CSS -->
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="hidden">
+
+	<header class="hlavicka">
+		<img class="logo" src="logo drevene.png" alt="logo">
+
+		<nav class="menu" role="navigation">
+			<ul>
+				<li><a href="#o nás">O nás</a></li>
+				<li><a href="#doprava">Doprava</a></li>
+				<li><a href="#kontakt">Kontakt</a></li>
+			</ul>
+		</nav>
+	</header>
+ </div>
+
+
+	<main>
+<div class="hidden">
+		<!-- hero sekce s obrázkem a hlavním nadpisem -->
+		<section class="hero">
+			<div class="obsah-sekce">
+				<h1>Tady začíná pořádná chuť</h1>
+
+				<p class="hero-text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+				</p>
+
+			</div>
+			</div>
+		</section>
+
+
+		<!-- sekce Vítejte v naší cukrárně -->
+		<section id="o nás">
+			<div class="hidden">
+			<div class="obsah-sekce dva-sloupce">
+
+				<div class="sloupec">
+					<h2 class="nadpis-sekce">Vítejte</h2>
+
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus officia minima reiciendis beatae, quo consequatur blanditiis molestiae laborum, at porro ipsum soluta temporibus.</p>
+				</div>
+
+				<div class="sloupec">
+					<img class="foto" src="masino na talíři.jpg" alt="masino na talíři">
+				</div>
+            </div> 
+			</div>
+		</section>
+
+
+		<!-- sekce Náš přístup k pečení -->
+		<section id="doprava">
+			<div class="hidden">
+			<div class="obsah-sekce dva-sloupce">
+				<div class="sloupec">
+					<img class="foto" src="masino.jpg" alt="masino">
+				</div>
+
+				<div class="sloupec">
+					<h2 class="nadpis-sekce">Doprava</h2>
+
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste dolorem possimus facilis quae minima autem eius consequuntur quia magnam assumenda, repudiandae commodi deleniti alias, ipsum, quisquam aliquid iusto tenetur suscipit.</p>
+
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus officia minima reiciendis beatae, quo consequatur blanditiis molestiae laborum, at porro ipsum soluta temporibus.</p>
+
+				</div>
+            </div>
+			</div>
+		</section>
+
+
+	</main>
+
+
+
+	<footer class="paticka">
+		<section id="kontakt"></section>
+			<div class="kontakty">
+  <div>tel. +420 776 138 325</div><div>ičo: 09947311, dič: CZ09947311</div><div>Adresa: Hliněná 472, Kunovice 686 04</div>
+  
+  </div>
+</footer>
+
+</div>
+</section>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        } else {
+            entry.target.classList.remove("show");
+        }
+    });
+});
+
+document.querySelectorAll('.hidden').forEach(el => {
+    observer.observe(el);
+});
+</script>
+
+
+</body>
+</html>

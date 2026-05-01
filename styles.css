@@ -1,0 +1,148 @@
+html { box-sizing: border-box; }
+*, ::before, ::after { box-sizing: inherit; }
+
+body {
+    margin: 0;
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #faf1e8;
+    background-image: url(barva.png);
+    position: relative;
+    min-height: 100vh;
+}
+
+.obsah-sekce {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.45;
+    color: #faf1e8;
+    margin-top: 0;
+}
+
+h1 { font-size: 50px; color: #faf1e8;}
+h2 { font-size: 36px; }
+h3 { font-size: 18px; }
+
+.hlavicka {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    max-width: 1150px;
+    margin: 0 auto;
+    font-size: 22px;
+}
+
+.logo {
+    width: 140px;
+    padding-top: 10px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: #faf1e8;
+}
+
+.menu a:hover {
+    background-color: #94736d;
+    color: #faf1e8;
+}
+
+.hero {
+    background-image: url(pozadí.png);
+    background-size: cover;
+    background-position: center;
+    color: #faf1e8;
+}
+
+.hero .obsah-sekce {
+    padding: 120px 20px;
+    max-width: 1100px;
+}
+
+.hero-text {
+    font-style: italic;
+    font-size: 24px;
+    max-width: 60%;
+}
+.hero h1 {
+    color: #faf1e8;
+    max-width: 50%;
+}
+
+.dva-sloupce {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.sloupec {
+    flex: 1;
+}
+
+.foto {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.tlacitko {
+    display: inline-block;
+    background-color: #94736d;
+    color: #faf1e8;
+    padding: 10px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.tlacitko:hover {
+    background-color: #94736d;
+}
+
+.sekce-seda {
+    background-image: url(barva.png);
+}
+
+.paticka {
+    background-color: #222428;
+    color: #faf1e8;
+    text-align: center;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+ 
+
+.kontakty {
+    display: flex;
+  gap: 40px;
+  margin: 0;
+  text-align: center;
+  justify-content: center;  /* horizontální střed */
+    align-items: center;      /* vertikální střed */
+    height: 150px;
+}
+
